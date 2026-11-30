@@ -1,1 +1,1 @@
-print("陳太帥")
+print("你是GAY")
